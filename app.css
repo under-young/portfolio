@@ -464,7 +464,7 @@ body[data-sk="a"] .endc .playb { margin-top: 30px; }
 }
 
 /* ---- first and last page in the look of the PDF cover ---- */
-.land.pdf, .end.pdf { display: block; padding: 0; color: #191f28; background: #FFD400 url('img/cover.webp?v=12161938') center 62% / cover no-repeat; overflow: hidden; }
+.land.pdf, .end.pdf { display: block; padding: 0; color: #191f28; background: #FFD400 url('img/cover.webp?v=12162122') center 62% / cover no-repeat; overflow: hidden; }
 .land.pdf::before, .end.pdf::before { content: ''; position: absolute; left: 0; right: 0; top: 30%; bottom: 0; background: linear-gradient(to bottom, rgba(255,214,10,0), rgba(255,214,10,.9) 26%, rgba(255,214,10,.96)); pointer-events: none; }
 .end.pdf::before { top: 22%; }
 .pdf .landc, .pdf .endc { position: relative; z-index: 2; min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; text-align: center; padding: 30px 24px clamp(28px, 7vh, 64px); }
@@ -505,3 +505,11 @@ body[data-sk="a"] .endc .playb { margin-top: 30px; }
 /* 첫 장: 글과 프로필을 조금 위로 */
 .land.pdf .landc { padding-bottom: clamp(60px, 14vh, 130px); }
 @media (max-width: 700px) { .land.pdf .landc { padding-bottom: 150px; } }
+
+/* 소개의 프로젝트 여섯 개: 세 개씩 두 줄 */
+.m-intro { flex-wrap: wrap; justify-content: center; width: 470px; gap: 16px 14px; }
+.m-intro > div { width: 138px; padding: 13px 13px 12px; }
+.m-intro svg { width: 58px; height: 58px; margin-bottom: 8px; }
+.m-intro b { font-size: 16px; }
+
+.v-pics.sharp img { border-radius: 0; }
